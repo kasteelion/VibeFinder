@@ -1,73 +1,63 @@
-# React + TypeScript + Vite
+# VibeFinder 🔮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Discover your true aesthetic archetype.**
 
-Currently, two official plugins are available:
+VibeFinder is a "Tinder-style" interaction game where you swipe through a deck of curated characters. Based on your preferences (Warmth, Futurism, Chaos), the system calculates your unique "Vibe Vector" and assigns you one of 8 distinct archetypes.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+👉 **[Play the Live Demo](https://kasteelion.github.io/VibeFinder)**
 
-## React Compiler
+![VibeFinder Preview](/src/assets/archetypes/timeless%20royal.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- **Swipe Mechanics**: Smooth, physics-based card interactions (Drag/Swipe).
+- **Intelligent Scoring**: Calculates your preference vector in real-time across 3 axes.
+- **Dynamic Animations**: 3D Tilt effects, "Fly-Out" animations, and result staggered reveals.
+- **Keyboard Support**: Use `Left Arrow` / `Right Arrow` for desktop play.
+- **Responsive Design**: Fully immersive, full-screen experience on Mobile and Desktop.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🛠 Tech Stack
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **Framework**: React + TypeScript + Vite
+- **Animation**: Framer Motion
+- **Styling**: Vanilla CSS (High performance, custom design system)
+- **Icons**: Lucide React
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (v18+)
+
+### Installation
+
+```bash
+# Clone the repository
+git clone https://github.com/kasteelion/VibeFinder.git
+
+# Enter the directory
+cd VibeFinder
+
+# Install dependencies
+npm install
+
+# Start the development server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📦 Deployment
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+This project is configured for **GitHub Pages**.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+# Build and Deploy
+npm run deploy
 ```
+
+The site will be live at `https://kasteelion.github.io/VibeFinder`.
+
+---
+
+Created with 💜 by [Kasteelion](https://github.com/kasteelion)
