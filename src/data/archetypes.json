@@ -1,0 +1,58 @@
+[
+  {
+    "id": "result_digital_dreamer",
+    "title": "The Digital Dreamer",
+    "description": "You are a cloud of pure potential. Warm, glitchy, and infinitely optimistic.",
+    "target_vector": { "warmth": 9, "futurism": 9, "chaos": 9 },
+    "result_image": "/src/assets/archetypes/digital dreamer.png"
+  },
+  {
+    "id": "result_starlight_visionary",
+    "title": "The Starlight Visionary",
+    "description": "You see the future clearly. Bright, advanced, and perfectly structured.",
+    "target_vector": { "warmth": 9, "futurism": 9, "chaos": -9 },
+    "result_image": "/src/assets/archetypes/starlight visionary.png"
+  },
+  {
+    "id": "result_wild_heart",
+    "title": "The Wild Heart",
+    "description": "Untamed and organic. You run on instinct and ancient solar power.",
+    "target_vector": { "warmth": 9, "futurism": -9, "chaos": 9 },
+    "result_image": "/src/assets/archetypes/wild heart.png"
+  },
+  {
+    "id": "result_cozy_scholar",
+    "title": "The Cozy Scholar",
+    "description": "A cup of tea in a library at the end of the world. Warm, nostalgic, and safe.",
+    "target_vector": { "warmth": 9, "futurism": -9, "chaos": -9 },
+    "result_image": "/src/assets/archetypes/cozy scholar.png"
+  },
+  {
+    "id": "result_neon_renegade",
+    "title": "The Neon Renegade",
+    "description": "Cyberpunk adrenaline. You thrive in the noise and the midnight rain.",
+    "target_vector": { "warmth": -9, "futurism": 9, "chaos": 9 },
+    "result_image": "/src/assets/archetypes/neon renegade.png"
+  },
+  {
+    "id": "result_hightech_sovereign",
+    "title": "The High-Tech Sovereign",
+    "description": "Absolute efficiency. You are the CEO of the future. Cool using control.",
+    "target_vector": { "warmth": -9, "futurism": 9, "chaos": -9 },
+    "result_image": "/src/assets/archetypes/high-tech sovereign.png"
+  },
+  {
+    "id": "result_forest_spirit",
+    "title": "The Forest Spirit",
+    "description": "Deep moss and ancient shadows. You are mysterious, older than time, and untamable.",
+    "target_vector": { "warmth": -9, "futurism": -9, "chaos": 9 },
+    "result_image": "/src/assets/archetypes/forest spirit.png"
+  },
+  {
+    "id": "result_timeless_royal",
+    "title": "The Timeless Royal",
+    "description": "An echo of ancient grandeur. You stand as a pillar of dignity amidst the chaos of time, embodying history, tradition, and quiet strength. While others rush toward the unknown, you remain grounded in the wisdom of the past, radiating a regal aura that commands respect without saying a word.",
+    "target_vector": { "warmth": -9, "futurism": -9, "chaos": -9 },
+    "result_image": "/src/assets/archetypes/timeless royal.png"
+  }
+]

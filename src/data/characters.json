@@ -1,0 +1,61 @@
+[
+  { "id": "priya_a", "name": "Priya Sharma (A)", "image": "/src/assets/characters/priya_a.png", "scores": { "warmth": 6, "futurism": -2, "chaos": -2 }, "variant": "Base" },
+  { "id": "priya_b", "name": "Priya Sharma (B)", "image": "/src/assets/characters/priya_b.png", "scores": { "warmth": 7, "futurism": -10, "chaos": -5 }, "variant": "Scene" },
+
+  { "id": "amina_a", "name": "Amina Benali (A)", "image": "/src/assets/characters/amina_a.png", "scores": { "warmth": -3, "futurism": 6, "chaos": -2 }, "variant": "Base" },
+  { "id": "amina_b", "name": "Amina Benali (B)", "image": "/src/assets/characters/amina_b.png", "scores": { "warmth": -8, "futurism": 9, "chaos": 4 }, "variant": "Scene" },
+
+  { "id": "daisy_a", "name": "Daisy Dawson (A)", "image": "/src/assets/characters/daisy_a.png", "scores": { "warmth": 5, "futurism": -3, "chaos": -6 }, "variant": "Base" },
+  { "id": "daisy_b", "name": "Daisy Dawson (B)", "image": "/src/assets/characters/daisy_b.png", "scores": { "warmth": 10, "futurism": -5, "chaos": 2 }, "variant": "Scene" },
+
+  { "id": "marisol_a", "name": "Marisol Rivera (A)", "image": "/src/assets/characters/marisol_a.png", "scores": { "warmth": 8, "futurism": -2, "chaos": 3 }, "variant": "Base" },
+  { "id": "marisol_b", "name": "Marisol Rivera (B)", "image": "/src/assets/characters/marisol_b.png", "scores": { "warmth": -6, "futurism": 7, "chaos": -9 }, "variant": "Scene" },
+
+  { "id": "inara_a", "name": "Inara Velez (A)", "image": "/src/assets/characters/inara_a.png", "scores": { "warmth": 7, "futurism": 0, "chaos": 2 }, "variant": "Base" },
+  { "id": "inara_b", "name": "Inara Velez (B)", "image": "/src/assets/characters/inara_b.png", "scores": { "warmth": 2, "futurism": 2, "chaos": -6 }, "variant": "Scene" },
+
+  { "id": "simone_a", "name": "Simone Brooks (A)", "image": "/src/assets/characters/simone_a.png", "scores": { "warmth": 4, "futurism": 0, "chaos": -5 }, "variant": "Base" },
+  { "id": "simone_b", "name": "Simone Brooks (B)", "image": "/src/assets/characters/simone_b.png", "scores": { "warmth": -3, "futurism": 2, "chaos": -9 }, "variant": "Scene" },
+
+  { "id": "sitara_a", "name": "Sitara Saanvi (A)", "image": "/src/assets/characters/sitara_a.png", "scores": { "warmth": 5, "futurism": -1, "chaos": -3 }, "variant": "Base" },
+  { "id": "sitara_b", "name": "Sitara Saanvi (B)", "image": "/src/assets/characters/sitara_b.png", "scores": { "warmth": 4, "futurism": -9, "chaos": -7 }, "variant": "Scene" },
+
+  { "id": "talia_a", "name": "Talia Levi (A)", "image": "/src/assets/characters/talia_a.png", "scores": { "warmth": 3, "futurism": -2, "chaos": -1 }, "variant": "Base" },
+  { "id": "talia_b", "name": "Talia Levi (B)", "image": "/src/assets/characters/talia_b.png", "scores": { "warmth": 7, "futurism": -1, "chaos": -5 }, "variant": "Scene" },
+
+  { "id": "sasha_a", "name": "Sasha King (A)", "image": "/src/assets/characters/sasha_a.png", "scores": { "warmth": 2, "futurism": 1, "chaos": 8 }, "variant": "Base" },
+  { "id": "sasha_b", "name": "Sasha King (B)", "image": "/src/assets/characters/sasha_b.png", "scores": { "warmth": -2, "futurism": -4, "chaos": -9 }, "variant": "Scene" },
+
+  { "id": "siofra_a", "name": "Siofra Quinn (A)", "image": "/src/assets/characters/siofra_a.png", "scores": { "warmth": 2, "futurism": 0, "chaos": 4 }, "variant": "Base" },
+  { "id": "siofra_b", "name": "Siofra Quinn (B)", "image": "/src/assets/characters/siofra_b.png", "scores": { "warmth": 5, "futurism": -10, "chaos": 2 }, "variant": "Scene" },
+
+  { "id": "audrey_a", "name": "Audrey Thorne (A)", "image": "/src/assets/characters/audrey_a.png", "scores": { "warmth": 2, "futurism": 2, "chaos": 4 }, "variant": "Base" },
+  { "id": "audrey_b", "name": "Audrey Thorne (B)", "image": "/src/assets/characters/audrey_b.png", "scores": { "warmth": 6, "futurism": -7, "chaos": -9 }, "variant": "Scene" },
+
+  { "id": "avery_a", "name": "Avery Blake (A)", "image": "/src/assets/characters/avery_a.png", "scores": { "warmth": -6, "futurism": 3, "chaos": 4 }, "variant": "Base" },
+  { "id": "avery_b", "name": "Avery Blake (B)", "image": "/src/assets/characters/avery_b.png", "scores": { "warmth": -4, "futurism": 1, "chaos": 8 }, "variant": "Scene" },
+
+  { "id": "hallie_a", "name": "Hallie Bennett (A)", "image": "/src/assets/characters/hallie_a.png", "scores": { "warmth": 6, "futurism": 0, "chaos": -1 }, "variant": "Base" },
+  { "id": "hallie_b", "name": "Hallie Bennett (B)", "image": "/src/assets/characters/hallie_b.png", "scores": { "warmth": -1, "futurism": 1, "chaos": -7 }, "variant": "Scene" },
+
+  { "id": "harper_a", "name": "Harper Mae (A)", "image": "/src/assets/characters/harper_a.png", "scores": { "warmth": 8, "futurism": -4, "chaos": -2 }, "variant": "Base" },
+  { "id": "harper_b", "name": "Harper Mae (B)", "image": "/src/assets/characters/harper_b.png", "scores": { "warmth": 10, "futurism": -6, "chaos": -8 }, "variant": "Scene" },
+
+  { "id": "freydis_a", "name": "Freydis Holm (A)", "image": "/src/assets/characters/freydis_a.png", "scores": { "warmth": -2, "futurism": 2, "chaos": 5 }, "variant": "Base" },
+  { "id": "freydis_b", "name": "Freydis Holm (B)", "image": "/src/assets/characters/freydis_b.png", "scores": { "warmth": 6, "futurism": -9, "chaos": 4 }, "variant": "Scene" },
+
+  { "id": "jordan_a", "name": "Jordan Vance (A)", "image": "/src/assets/characters/jordan_a.png", "scores": { "warmth": 2, "futurism": 3, "chaos": 2 }, "variant": "Base" },
+  { "id": "jordan_b", "name": "Jordan Vance (B)", "image": "/src/assets/characters/jordan_b.png", "scores": { "warmth": 1, "futurism": 1, "chaos": -8 }, "variant": "Scene" },
+
+  { "id": "linh_a", "name": "Linh Nguyen (A)", "image": "/src/assets/characters/linh_a.png", "scores": { "warmth": 5, "futurism": 0, "chaos": -3 }, "variant": "Base" },
+  { "id": "linh_b", "name": "Linh Nguyen (B)", "image": "/src/assets/characters/linh_b.png", "scores": { "warmth": 9, "futurism": -6, "chaos": -4 }, "variant": "Scene" },
+
+  { "id": "mela_a", "name": "Mela Hart (A)", "image": "/src/assets/characters/mela_a.png", "scores": { "warmth": 7, "futurism": -2, "chaos": 0 }, "variant": "Base" },
+  { "id": "mela_b", "name": "Mela Hart (B)", "image": "/src/assets/characters/mela_b.png", "scores": { "warmth": 10, "futurism": -5, "chaos": -6 }, "variant": "Scene" },
+
+  { "id": "natsumi_a", "name": "Natsumi Maki (A)", "image": "/src/assets/characters/natsumi_a.png", "scores": { "warmth": 2, "futurism": 4, "chaos": 3 }, "variant": "Base" },
+  { "id": "natsumi_b", "name": "Natsumi Maki (B)", "image": "/src/assets/characters/natsumi_b.png", "scores": { "warmth": -8, "futurism": 9, "chaos": 8 }, "variant": "Scene" },
+
+  { "id": "luna_a", "name": "Luna Vex (A)", "image": "/src/assets/characters/luna_a.png", "scores": { "warmth": 3, "futurism": 4, "chaos": 6 }, "variant": "Base" },
+  { "id": "luna_b", "name": "Luna Vex (B)", "image": "/src/assets/characters/luna_b.png", "scores": { "warmth": -7, "futurism": 10, "chaos": 7 }, "variant": "Scene" }
+]

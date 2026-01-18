@@ -1,0 +1,244 @@
+/* --- Main Layout --- */
+.result-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background: #050505; /* Deep black background */
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #fff;
+}
+
+.result-card {
+  background: #111;
+  border-radius: 24px;
+  width: 95vw;
+  max-width: 1100px;
+  max-height: 85vh; /* Keep it contained */
+  box-shadow: 0 40px 80px -20px rgba(0,0,0,0.8); /* Deep, soft shadow */
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Desktop: Side-by-side */
+@media (min-width: 768px) {
+  .result-card {
+    flex-direction: row;
+    align-items: stretch;
+  }
+}
+
+/* --- Image Section --- */
+.result-image {
+  height: 300px;
+  width: 100%;
+  background-size: cover;
+  background-position: top center;
+  flex-shrink: 0;
+  position: relative;
+}
+
+/* Add a subtle gradient overlay to the image so it blends with the card */
+.result-image::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 40%;
+  background: linear-gradient(to top, #111, transparent);
+}
+
+@media (min-width: 768px) {
+  .result-image {
+    width: 50%;
+    height: auto;
+    min-height: 500px;
+  }
+  
+  .result-image::after {
+    height: 100%;
+    width: 30%;
+    right: 0;
+    left: auto;
+    background: linear-gradient(to left, #111, transparent);
+  }
+}
+
+/* --- Content Section --- */
+.result-content {
+  padding: 30px 40px; /* Reduced padding to prevent cutoff */
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0; /* Ensure text wraps correctly */
+}
+
+/* Archetype Title */
+.result-content h1 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin: 0 0 10px 0;
+  color: #fff;
+  letter-spacing: -1px;
+  background: linear-gradient(90deg, #fff, #aaa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.description {
+  font-size: 1.05rem;
+  color: #999;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* --- Vibe Spectrum (The Stats) --- */
+.vibe-stats {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.05);
+  margin-bottom: 2rem;
+}
+
+.vibe-stats h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #555;
+  letter-spacing: 2px;
+  margin: 0 0 20px 0;
+  text-align: center;
+  font-weight: 700;
+}
+
+.stat-row {
+  margin-bottom: 20px;
+}
+
+.stat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 8px;
+}
+
+.axis-title {
+  font-weight: 700;
+  color: #eee;
+  font-size: 0.95rem;
+}
+
+.axis-value {
+  font-family: 'Courier New', monospace;
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+/* --- The Bar Track --- */
+.stat-track.bidirectional {
+  position: relative;
+  width: 100%;
+  height: 6px; /* Sleek, thin line */
+  background: #222;
+  border-radius: 3px;
+  overflow: visible; /* Allow glow to spill */
+}
+
+/* The vertical center line marker */
+.center-line {
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  background: #444;
+  transform: translateX(-50%);
+  z-index: 2;
+  border-radius: 2px;
+}
+
+/* --- The Animated Fill --- */
+.stat-fill {
+  height: 100%;
+  position: absolute;
+  top: 0;
+  border-radius: 4px;
+  transition: width 1s cubic-bezier(0.2, 1, 0.3, 1);
+  box-shadow: 0 0 10px currentColor; /* Creates the neon glow using the text color */
+}
+
+/* LOGIC: 
+   If Positive: Anchor Left at 50%.
+   If Negative: Anchor Right at 50%.
+*/
+.stat-fill.positive {
+  left: 50%;
+  transform-origin: left;
+}
+
+.stat-fill.negative {
+  right: 50%;
+  transform-origin: right;
+}
+
+/* --- Axis Colors (Matches Vibe Cube) --- */
+
+/* Warmth: Cold (-10) to Warm (+10) */
+.warmth-bar.negative { background: #00e5ff; color: rgba(0, 229, 255, 0.4); } /* Cyan */
+.warmth-bar.positive { background: #ff7b00; color: rgba(255, 123, 0, 0.4); } /* Orange */
+
+/* Futurism: Past (-10) to Future (+10) */
+.futurism-bar.negative { background: #ffd700; color: rgba(255, 215, 0, 0.4); } /* Gold */
+.futurism-bar.positive { background: #d000ff; color: rgba(208, 0, 255, 0.4); } /* Neon Purple */
+
+/* Chaos: Order (-10) to Chaos (+10) */
+.chaos-bar.negative { background: #ffffff; color: rgba(255, 255, 255, 0.4); } /* White */
+.chaos-bar.positive { background: #ccff00; color: rgba(204, 255, 0, 0.4); } /* Acid Green */
+
+/* --- Labels under the bar --- */
+.stat-labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Dynamic colors for the labels */
+.label-left { color: #555; transition: color 0.3s; }
+.label-right { color: #555; transition: color 0.3s; }
+
+/* Highlight the active side label */
+.stat-row.negative .label-left { color: #fff; text-shadow: 0 0 8px currentColor; }
+.stat-row.positive .label-right { color: #fff; text-shadow: 0 0 8px currentColor; }
+
+/* --- Restart Button --- */
+.restart-btn {
+  background: #fff;
+  color: #000;
+  border: none;
+  padding: 18px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  border-radius: 12px;
+  cursor: pointer;
+  width: 100%;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.restart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(255,255,255,0.15);
+}

@@ -1,0 +1,61 @@
+[
+  { "id": "priya_a", "name": "Priya Sharma (A)", "image": "/src/assets/priya_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "priya_b", "name": "Priya Sharma (B)", "image": "/src/assets/priya_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "amina_a", "name": "Amina Benali (A)", "image": "/src/assets/amina_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "amina_b", "name": "Amina Benali (B)", "image": "/src/assets/amina_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "daisy_a", "name": "Daisy Dawson (A)", "image": "/src/assets/daisy_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "daisy_b", "name": "Daisy Dawson (B)", "image": "/src/assets/daisy_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "marisol_a", "name": "Marisol Rivera (A)", "image": "/src/assets/marisol_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "marisol_b", "name": "Marisol Rivera (B)", "image": "/src/assets/marisol_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "inara_a", "name": "Inara Velez (A)", "image": "/src/assets/inara_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "inara_b", "name": "Inara Velez (B)", "image": "/src/assets/inara_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "simone_a", "name": "Simone Brooks (A)", "image": "/src/assets/simone_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "simone_b", "name": "Simone Brooks (B)", "image": "/src/assets/simone_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "sitara_a", "name": "Sitara Saanvi (A)", "image": "/src/assets/sitara_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "sitara_b", "name": "Sitara Saanvi (B)", "image": "/src/assets/sitara_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "talia_a", "name": "Talia Levi (A)", "image": "/src/assets/talia_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "talia_b", "name": "Talia Levi (B)", "image": "/src/assets/talia_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "sasha_a", "name": "Sasha King (A)", "image": "/src/assets/sasha_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "sasha_b", "name": "Sasha King (B)", "image": "/src/assets/sasha_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "siofra_a", "name": "Siofra Quinn (A)", "image": "/src/assets/siofra_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "siofra_b", "name": "Siofra Quinn (B)", "image": "/src/assets/siofra_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "audrey_a", "name": "Audrey Thorne (A)", "image": "/src/assets/audrey_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "audrey_b", "name": "Audrey Thorne (B)", "image": "/src/assets/audrey_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "avery_a", "name": "Avery Blake (A)", "image": "/src/assets/avery_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "avery_b", "name": "Avery Blake (B)", "image": "/src/assets/avery_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "hallie_a", "name": "Hallie Bennett (A)", "image": "/src/assets/hallie_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "hallie_b", "name": "Hallie Bennett (B)", "image": "/src/assets/hallie_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "harper_a", "name": "Harper Mae (A)", "image": "/src/assets/harper_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "harper_b", "name": "Harper Mae (B)", "image": "/src/assets/harper_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "freydis_a", "name": "Freydis Holm (A)", "image": "/src/assets/freydis_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "freydis_b", "name": "Freydis Holm (B)", "image": "/src/assets/freydis_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "jordan_a", "name": "Jordan Vance (A)", "image": "/src/assets/jordan_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "jordan_b", "name": "Jordan Vance (B)", "image": "/src/assets/jordan_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "linh_a", "name": "Linh Nguyen (A)", "image": "/src/assets/linh_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "linh_b", "name": "Linh Nguyen (B)", "image": "/src/assets/linh_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "mela_a", "name": "Mela Hart (A)", "image": "/src/assets/mela_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "mela_b", "name": "Mela Hart (B)", "image": "/src/assets/mela_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "natsumi_a", "name": "Natsumi Maki (A)", "image": "/src/assets/natsumi_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "natsumi_b", "name": "Natsumi Maki (B)", "image": "/src/assets/natsumi_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" },
+
+  { "id": "luna_a", "name": "Luna Vex (A)", "image": "/src/assets/luna_a.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Base" },
+  { "id": "luna_b", "name": "Luna Vex (B)", "image": "/src/assets/luna_b.png", "scores": { "warmth": 0, "futurism": 0, "chaos": 0 }, "variant": "Scene" }
+]
